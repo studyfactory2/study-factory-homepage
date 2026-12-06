@@ -23,11 +23,11 @@ const PcProductDetailPage = ({ product }: PcProductDetailPageProps) => {
 				</Stack>
 
 				<Stack className="pc-product-detail-page__panel">
-					<Typography component="span">Status</Typography>
+					<Typography component="span">운영 상태</Typography>
 					<Typography component="strong">{product.status}</Typography>
 					{product.href && (
 						<Button component={Link} href={product.href} target="_blank" rel="noreferrer" endIcon={<ArrowOutwardIcon />}>
-							Visit product
+							서비스 열기
 						</Button>
 					)}
 				</Stack>

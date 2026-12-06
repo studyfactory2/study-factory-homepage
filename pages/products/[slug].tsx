@@ -10,12 +10,10 @@ interface ProductDetailProps {
 	product: ProductConfig;
 }
 
-export const getStaticPaths: GetStaticPaths = async () => ({
-	paths: PRODUCTS.map((product) => ({
-		params: {
-			slug: product.slug,
-		},
-	})),
+export const getStaticPaths: GetStaticPaths = async ({ locales, defaultLocale }) => ({
+	paths: (locales ?? [defaultLocale]).flatMap((locale) =>
+		PRODUCTS.map(({ slug }) => ({ params: { slug }, locale })),
+	),
 	fallback: false,
 });
 

@@ -12,10 +12,7 @@ const PcProductsPage = () => {
 					Products
 				</Typography>
 				<Typography component="h1">자격증공장의 루틴을 제품으로 만듭니다.</Typography>
-				<Typography component="p">
-					공부 공간, 운영 시스템, 웹 제품은 따로 움직이지 않습니다. 실제 운영에서 발견한 문제를 제품으로
-					정리합니다.
-				</Typography>
+				<Typography component="p">부산 학습 공간과 회원용 Study Factory App, 재택근무반 자공온라인을 운영합니다. 연구소는 현장에서 사용하는 관리 도구를 교육기관용 SaaS로 발전시키고 있습니다.</Typography>
 			</Stack>
 
 			<Stack direction="row" className="pc-products-page__grid">

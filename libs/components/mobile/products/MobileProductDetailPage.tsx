@@ -15,13 +15,13 @@ const MobileProductDetailPage = ({ product }: MobileProductDetailPageProps) => {
 		<Box component="main" className="product-detail-page mobile-product-detail-page">
 			<Stack className="mobile-page-hero">
 				<Typography component="span" className="section-kicker">
-					{product.category}
+					{product.category} · {product.status}
 				</Typography>
 				<Typography component="h1">{product.name}</Typography>
 				<Typography component="p">{product.description}</Typography>
 				{product.href && (
 					<Button component={Link} href={product.href} target="_blank" rel="noreferrer" endIcon={<ArrowOutwardIcon />}>
-						Visit product
+						서비스 열기
 					</Button>
 				)}
 			</Stack>

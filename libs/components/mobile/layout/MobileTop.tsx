@@ -8,7 +8,7 @@ import Drawer from '@mui/material/Drawer';
 import IconButton from '@mui/material/IconButton';
 import Stack from '@mui/material/Stack';
 import Typography from '@mui/material/Typography';
-import { BRAND, NAVIGATION_ITEMS } from '../../../config';
+import { BRAND, COMPANY_LINKS, NAVIGATION_ITEMS } from '../../../config';
 
 const MobileTop = () => {
 	const [open, setOpen] = useState(false);
@@ -27,6 +27,10 @@ const MobileTop = () => {
 					<MenuIcon />
 				</IconButton>
 			</Stack>
+
+			<nav className="mobile-top__quick-links" aria-label="회사 및 이용 안내">
+				{COMPANY_LINKS.map((item) => <Link key={item.href} href={item.href}>{item.label}</Link>)}
+			</nav>
 
 			<Drawer anchor="right" open={open} onClose={() => setOpen(false)} className="mobile-nav-drawer">
 				<Stack className="mobile-nav-drawer__content">
@@ -48,9 +52,6 @@ const MobileTop = () => {
 					<Stack className="mobile-nav-drawer__actions">
 						<Button component={Link} href={router.asPath} locale={nextLocale} variant="outlined">
 							{nextLocale.toUpperCase()}
-						</Button>
-						<Button component={Link} href="/contact" variant="contained" onClick={() => setOpen(false)}>
-							상담 예약
 						</Button>
 					</Stack>
 				</Stack>

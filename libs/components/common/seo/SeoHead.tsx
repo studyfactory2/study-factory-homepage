@@ -11,8 +11,8 @@ interface SeoHeadProps {
 const SeoHead = (props: SeoHeadProps) => {
 	const title = props.title ?? DEFAULT_SEO.title;
 	const description = props.description ?? DEFAULT_SEO.description;
-	const url = `${DEFAULT_SEO.url}${props.path ?? ''}`;
-	const image = props.image ?? DEFAULT_SEO.image;
+	const url = new URL(props.path ?? '/', DEFAULT_SEO.url).href;
+	const image = new URL(props.image ?? DEFAULT_SEO.image, DEFAULT_SEO.url).href;
 
 	return (
 		<Head>

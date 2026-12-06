@@ -29,3 +29,23 @@
 @import 'mobile/research-lab/research-lab.scss';
 @import 'mobile/contact/contact.scss';
 @import 'mobile/faq/faq.scss';
+
+.info-article {
+	width: min(760px, calc(100% - 40px));
+	margin: 0 auto;
+	padding: clamp(120px, 12vw, 176px) 0 96px;
+	word-break: keep-all;
+	overflow-wrap: anywhere;
+	h1 { font-size: clamp(32px, 5vw, 56px); line-height: 1.2; }
+	h2, summary { font-size: clamp(18px, 2vw, 22px); font-weight: 700; }
+	p { margin-top: 12px; color: $ink-soft; line-height: 1.85; }
+	&__intro { margin-bottom: 36px; }
+	section, details { padding: 22px 0; border-top: 1px solid $line; }
+	summary { cursor: pointer; }
+	a { text-decoration: underline; text-underline-offset: 3px; }
+}
+.contact-form {
+	.contact-phone { font-size: clamp(26px, 3vw, 36px); color: $forest; }
+	h2:not(:first-child) { border-top: 1px solid $line; padding-top: 22px; }
+	[role="status"]:empty { display: none; }
+}

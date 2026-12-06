@@ -12,7 +12,7 @@ const MobileProductsPage = () => {
 					Products
 				</Typography>
 				<Typography component="h1">루틴을 제품으로 만듭니다.</Typography>
-				<Typography component="p">실제 공간 운영에서 발견한 문제를 웹과 PWA로 정리합니다.</Typography>
+				<Typography component="p">부산 학습 공간과 회원용 Study Factory App, 재택근무반 자공온라인을 운영합니다. 연구소는 현장에서 사용하는 관리 도구를 교육기관용 SaaS로 발전시키고 있습니다.</Typography>
 			</Stack>
 
 			<Stack className="mobile-products-page__list">

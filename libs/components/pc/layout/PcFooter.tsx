@@ -1,9 +1,10 @@
+import CompanyDetails from '../../common/layout/CompanyDetails';
 import Link from 'next/link';
 import ArrowOutwardIcon from '@mui/icons-material/ArrowOutward';
 import Box from '@mui/material/Box';
 import Stack from '@mui/material/Stack';
 import Typography from '@mui/material/Typography';
-import { BRAND, FOOTER_LINK_GROUPS } from '../../../config';
+import { BRAND, COMPANY, FOOTER_LINK_GROUPS } from '../../../config';
 
 const PcFooter = () => {
 	return (
@@ -13,6 +14,7 @@ const PcFooter = () => {
 					<Typography component="span">{BRAND.englishName}</Typography>
 					<Typography component="strong">{BRAND.koreanName}</Typography>
 					<Typography component="p">공부를 지속할 수 있는 환경과 루틴을 만듭니다.</Typography>
+					<CompanyDetails />
 				</Stack>
 
 				<Stack direction="row" className="pc-footer__links">
@@ -30,14 +32,14 @@ const PcFooter = () => {
 
 				<Stack className="pc-footer__contact">
 					<Typography component="span">상담 및 문의</Typography>
-					<a href={`mailto:${BRAND.email}`} className="pc-footer__email">
-						<span className="pc-footer__email-text">{BRAND.email}</span>
+					<a href={`mailto:${COMPANY.email}`} className="pc-footer__email">
+						<span className="pc-footer__email-text">{COMPANY.email}</span>
 						<ArrowOutwardIcon fontSize="small" />
 					</a>
 					<Stack className="pc-footer__phones">
-						<a href={`tel:${BRAND.studyFactoryPhone}`}>
-							<span>자격증공장</span>
-							{BRAND.studyFactoryPhone}
+						<a href={`tel:${COMPANY.phone}`}>
+							<span>대표 전화</span>
+							{COMPANY.phone}
 						</a>
 					</Stack>
 				</Stack>

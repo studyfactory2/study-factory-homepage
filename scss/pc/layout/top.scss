@@ -6,7 +6,7 @@
 		z-index: 20;
 		width: 100%;
 		border-bottom: 1px solid rgba(248, 243, 234, 0.1);
-		background: rgba(5, 7, 6, 0.44);
+		background: rgba(5, 7, 6, 0.78);
 		backdrop-filter: blur(20px);
 
 		&__container {
@@ -36,7 +36,7 @@
 		}
 
 		&__nav {
-			gap: 36px;
+			gap: clamp(12px, 2vw, 30px);
 		}
 
 		&__nav-link {

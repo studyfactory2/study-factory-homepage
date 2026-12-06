@@ -29,9 +29,6 @@ const PcTop = () => {
 					<Button component={Link} href={router.asPath} locale={nextLocale} variant="outlined" className="pc-top__locale">
 						{nextLocale.toUpperCase()}
 					</Button>
-					<Button component={Link} href="/contact" variant="contained">
-						상담 예약
-					</Button>
 				</Stack>
 			</Stack>
 		</Stack>

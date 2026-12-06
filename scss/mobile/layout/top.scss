@@ -6,13 +6,23 @@
 		z-index: 20;
 		width: 100%;
 		border-bottom: 1px solid rgba(248, 243, 234, 0.1);
-		background: rgba(5, 7, 6, 0.48);
+		background: rgba(5, 7, 6, 0.78);
 		backdrop-filter: blur(16px);
 
 		&__bar {
 			width: $mobile-container;
-			height: 74px;
+			height: 46px;
 			margin: 0 auto;
+		}
+
+		&__quick-links {
+			display: flex;
+			justify-content: space-between;
+			gap: 6px;
+			padding: 0 12px 6px;
+			color: $paper;
+			font-size: clamp(11px, 3vw, 14px);
+			a { padding: 3px 0; }
 		}
 
 		&__brand {
